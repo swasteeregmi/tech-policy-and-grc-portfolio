@@ -23,6 +23,9 @@ An evaluation of Google's GDPR Violation, breach of articles, recommended action
 [Third-Party Cyber Risk Evaluation Template](./risk-assessments/01-third-party-vendor-risk-template.md)  
 A standardized risk evaluation matrix mapping vendor architecture against National Institute of Standards and Technology (NIST) Cybersecurity Framework (CSF) controls.
 
+[Enterprise Generative AI Acceptable Use Policy and Risk Assessment Framework](./risk-assessments/02-generative-ai-acceptable-use-and-policy-risk-framework.md)
+A framework that sets governance boundaries for deploying and using Generative AI applications within an enterprise.
+
 ### Technical Mappings
 [GDPR vs. CCPA Technical Data Architecture Mapping](./frameworks-and-guides/gdpr-vs-ccpa-technical-mapping.md)  
 Quick-reference guide mapping database retention and deletion requirements under EU and US law.  
