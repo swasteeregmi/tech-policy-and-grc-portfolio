@@ -4,7 +4,7 @@
 
 **Date:** 10/01/2026
 
-**Target Audience:** Chief Information Science Officers, Engineering Leadership, Policy Analysts
+**Target Audience:** Chief Information Security Officers, Engineering Leadership, Policy Analysts
 
 **Relevant Frameworks:** General Data Protection Regulation (GDPR)
 
