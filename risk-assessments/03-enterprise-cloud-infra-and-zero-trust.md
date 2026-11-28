@@ -27,8 +27,11 @@ Cloud workloads and identity integrations are classified into three tiers based 
 ## 3. Core Control Domains & Assessment Criteria
 
 * **Identity & Privilege Boundaries (NIST SP 800-207):** Elimination of standing admin privileges, enforcement of conditional access policies, and lifecycle governance for non-human identities (API keys, Auth tokens).
-* **Configuration & Drift Management (Cloud Security Alliance (CSA) Cloud Control Matrix (CCM)):** Mandatory pre-deployment checks and continuous detection of configuration drift. 
+  
+* **Configuration & Drift Management (Cloud Security Alliance (CSA) Cloud Control Matrix (CCM)):** Mandatory pre-deployment checks and continuous detection of configuration drift.
+  
 * **Network Micro-Segmentation (NIST CSF PR.IR-01):** Prohibit direct public internet exposure for databases, object storage, and management interfaces; mandate private endpoints or identity-aware proxies (a security access layer that sits in front of applications and verifies user identity and policy rules before allowing requests through).
+  
 * **Telemetry & Auditability (ISO/IEC 27001):** Keep identity audit logs to a centralized, write-once-read-many (WORM) SIEM repository. Retain searchable logs for 90 days and cold archival logs for a minimum of 365 days to support forensic and regulatory investigations.
 
 --- 
@@ -38,8 +41,11 @@ Cloud workloads and identity integrations are classified into three tiers based 
 Before receiving production authorization, system owners must complete a structured assessment:
 
 **1. Architecture Intake & Tier Classification:** The engineering team submits an architectural data-flow diagram and data-classification manifest. GRC assigns an initial Risk Tier based on Section 2 criteria. 
+
 **2. Inherent Risk Scoring:** GRC calculates inherent risk using a 5x5 matrix evaluating Exploitability (network exposure, identity complexity) against Business Impact (data sensitivity, availability criticality). Scores of 15-25 trigger a mandatory Cloud Security Architecture review.
+
 **3. Control Verification & Gap Analysis:** Technical assessors validate automated evidence against Section 3 controls.
+
 **4. Residual Risk Sign-Off:** Once the required controls are verified, GRC calculates residual risk. Systems with Low or Moderate residual risk receive an Authority to Operate (ATO); High residual risk requires formal remediation or an executive exception prior to launch.
 
 ---
