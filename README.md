@@ -18,7 +18,7 @@ An evaluation of some policies under some proposed AI frameworks.
 [Policy Brief: Google's GDPR Violation](./policy-briefs/02-Google's_GDPR_Violation.md)
 An evaluation of Google's GDPR Violation, breach of articles, recommended actions, and evaluation of policies.
 
-[Policy Brief: Governance of Enterprise Deception Technology (Honeypots](./policy-briefs/03-governance-of-enterprise-deception-technology.md)
+[Policy Brief: Governance of Enterprise Deception Technology (Honeypots)](./policy-briefs/03-governance-of-enterprise-deception-technology.md)
 An evaluation of the Historical Evaluation, Classification, Impacts, Risks, Frameworks, and Assessment Criteria regarding enterprise deception technology (honeypots).
 
 
