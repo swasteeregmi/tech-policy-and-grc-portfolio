@@ -16,7 +16,7 @@ This portfolio contains policy analyses, risk management frameworks, and regulat
 
 An evaluation of some policies under some proposed AI frameworks.
 
-[Policy Brief: Google's GDPR Violation](./policy-briefs/02-Google's_GDPR_Violation.md)
+[Policy Brief: Google's GDPR Violation](./policy-briefs/02-Google's_GDPR_breach.md)
 
 An evaluation of Google's GDPR Violation, breach of articles, recommended actions, and evaluation of policies.
 
