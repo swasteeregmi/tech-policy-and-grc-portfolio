@@ -65,7 +65,7 @@ Before receiving production authorization, system owners must complete a structu
 
 |**Governance Activity**|**Cloud/Platform Engineering**|**Security Operations (SecOps)**|**Tech GRC & Compliance**|**Executive Leadership (CISO)**|
 |:---|:---|:---|:---|:---|
-|**Architecture Intake & IaC Tagging**| R | C | I | I |
+|**Architecture Intake & IaC Tagging**| R/A | C | I | I |
 |**Tier Classification & Control Assessment**| C | C | R/A | I |
 |**Cloud Security Posture Management (CSPM) & SIEM Alert**| R/A | C | I | I |
 |**Tier 1 Risk Exception Approval**| C | C | R | A |
