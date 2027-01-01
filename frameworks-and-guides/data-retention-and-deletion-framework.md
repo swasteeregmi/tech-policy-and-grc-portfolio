@@ -1,7 +1,9 @@
 # Data Retention, Deletion & Archival Policy
 
 **Author:** Swastee Regmi
+
 **Date:** 1/1/2027
+
 **Applicability:** NIST, SOC 2, ISO/IEC 27001, GDPR/CCPA
 
 ---
