@@ -9,7 +9,7 @@ B.S. & M.S. (expected) in Computer Science (Cybersecurity Concentration), Minor 
 ## Overview
 This portfolio contains policy analyses, risk management frameworks, and regulatory briefs written at the intersection of computer science, data privacy law, and cybersecurity governance. Rather than software engineering codebases, this repository demonstrates technical translation, regulatory mapping, and risk evaluation.
 
-## Portfolio Directory (in-progress)
+## Portfolio Directory (in progress)
 
 ### Policy Briefs & Regulatory Analyses
 [Policy Brief: Technical Feasibility and Regulatory Gaps in AI Policies](./policy-briefs/01-ai-policy-brief.md)  
@@ -33,6 +33,10 @@ A standardized risk evaluation matrix mapping vendor architecture against Nation
 [Enterprise Generative AI Acceptable Use Policy and Risk Assessment Framework](./risk-assessments/02-generative-ai-acceptable-use-and-policy-risk-framework.md)
 
 A framework that sets governance boundaries for deploying and using Generative AI applications within an enterprise.
+
+[Enterprise Cloud Infrastructure and Zero-Trust Identity Risk Assessment Framework](./risk-assessments/03-enterprise-cloud-infra-and-zero-trust.md)
+
+This framework establishes baseline risk evaluation criteria and access governance controls for enterprise cloud workloads and identity infrastructure.
 
 ### Technical Mappings
 [GDPR vs. CCPA Technical Data Architecture Mapping](./frameworks-and-guides/gdpr-vs-ccpa-technical-mapping.md)  
