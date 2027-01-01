@@ -38,7 +38,7 @@ A framework that sets governance boundaries for deploying and using Generative A
 
 This framework establishes baseline risk evaluation criteria and access governance controls for enterprise cloud workloads and identity infrastructure.
 
-### Technical Mappings
+### Technical Mappings, Frameworks and Guides
 [GDPR vs. CCPA Technical Data Architecture Mapping](./frameworks-and-guides/gdpr-vs-ccpa-technical-mapping.md)  
 
 Quick-reference guide mapping database retention and deletion requirements under EU and US law.  
